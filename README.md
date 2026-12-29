@@ -69,3 +69,8 @@ lake build
 lake build Challenge Solution
 bash scripts/palomar_preflight.sh --no-policy-sync
 ```
+
+## Writeup and Hexagon package
+
+- Report PDF: [`Actions.pdf`](Actions.pdf) (built via `bash scripts/build_arxiv_pdf.sh`; `view.pdf` is a copy of the same file).
+- Hexagon submission package: [`nowakowska1982-hexagon.zip`](nowakowska1982-hexagon.zip) (built via `python3 scripts/build_hexagon.py` after the PDF build).

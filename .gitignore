@@ -28,6 +28,9 @@ figures/
 dist/
 00README.json
 
+# Hexagon source package staging dir (the zip at the repo root is kept)
+/hexagon/
+
 # LaTeX build artifacts (`Actions.pdf` / `view.pdf` are deliverables)
 *.aux
 *.log
