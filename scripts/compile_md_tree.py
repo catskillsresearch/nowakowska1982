@@ -386,7 +386,20 @@ def shift_headings(text: str, delta: int) -> str:
         new_level = min(max(level + delta, 1), 6)
         return "#" * new_level + " " + m.group(2)
 
-    return HEADING_RE.sub(repl, text)
+    # Leave fenced blocks (Lean listings, source quotes) untouched so that
+    # listings stay verbatim copies of the Lean source, including module-doc
+    # titles written as ``# Title``.
+    out: list[str] = []
+    in_fence = False
+    for line in text.splitlines(keepends=True):
+        if line.lstrip().startswith("```"):
+            in_fence = not in_fence
+            out.append(line)
+        elif in_fence:
+            out.append(line)
+        else:
+            out.append(HEADING_RE.sub(repl, line))
+    return "".join(out)
 
 
 def align_body_headings(text: str, base_level: int) -> str:
