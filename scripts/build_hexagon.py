@@ -115,6 +115,12 @@ def main() -> int:
     if not bib.is_file():
         sys.exit("references.bib not found")
     shutil.copy2(bib, OUT_DIR / "references.bib")
+    # Apache License 2.0 text from leanprover/lean4 at commit b35cb10, required
+    # because the preamble reproduces Lean's lstlean.tex (see the notice there).
+    lic = ROOT / "scripts" / "LICENSE-lean4-lstlean"
+    if not lic.is_file():
+        sys.exit("missing scripts/LICENSE-lean4-lstlean")
+    shutil.copy2(lic, OUT_DIR / "LICENSE")
 
     files = sorted(p for p in OUT_DIR.iterdir() if p.is_file())
     if any(p.is_dir() for p in OUT_DIR.iterdir()):

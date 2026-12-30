@@ -81,6 +81,13 @@
 \definecolor{sortcolor}{rgb}{0.1, 0.5, 0.1}
 \definecolor{attributecolor}{rgb}{0.7, 0.1, 0.1}
 
+% The Lean listings language below is reproduced from lstlean.tex in the Lean 4
+% repository (doc/latex/lstlean.tex, commit b35cb10cf2ced51a2fd1880cfdbf75c71ab7a35a,
+% https://github.com/leanprover/lean4/blob/b35cb10cf2ced51a2fd1880cfdbf75c71ab7a35a/doc/latex/lstlean.tex).
+% Defined by Jeremy Avigad, 2015, by modifying Assia Mahboubi's SSR style;
+% Unicode replacements taken from Olivier Verdier's unixode.sty.
+% Licensed under the Apache License, Version 2.0; a copy of the license is
+% included in this archive as LICENSE. Modified here: blank lines removed.
 \input{lstlean}
 
 \lstdefinestyle{leanbox}{
@@ -212,6 +219,17 @@
     {⟶}{{\color{symbolcolor}\ensuremath{\longrightarrow}}}2
     {⟷}{{\ensuremath{\longleftrightarrow}}}2
     {⟹}{{\color{symbolcolor}\ensuremath{\Longrightarrow}}}2
+    {Λ}{{\ensuremath{\Lambda}}}1
+    {ε}{{\ensuremath{\varepsilon}}}1
+    {π}{{\ensuremath{\pi}}}1
+    {ρ}{{\ensuremath{\rho}}}1
+    {ℝ}{{\ensuremath{\mathbb{R}}}}1
+    {∑}{{\ensuremath{\sum}}}1
+    {ᶜ}{{\textsuperscript{c}}}1
+    {₋}{{\textsubscript{-}}}1
+    {’}{{'}}1
+    {“}{{``}}1
+    {”}{{''}}1
     {:=}{{\color{symbolcolor}:=}}2
     {=}{{\color{symbolcolor}=}}1
 }

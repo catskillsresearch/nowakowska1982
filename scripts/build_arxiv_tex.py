@@ -27,7 +27,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SCRIPTS = Path(__file__).resolve().parent
 sys.path.insert(0, str(SCRIPTS))
-from lean_listing_sanitize import chunk_line_ranges, sanitize_lean_for_arxiv
+from lean_listing_sanitize import chunk_line_ranges
 
 SRC = ROOT / "arxiv_with_code.md"
 OUT = ROOT / "arxiv.tex"
@@ -209,7 +209,9 @@ def strip_lean_copyright(code: str) -> str:
 
 def write_listing(code: str, listing_name: str) -> tuple[str, int]:
     LISTINGS_DIR.mkdir(parents=True, exist_ok=True)
-    source = sanitize_lean_for_arxiv(strip_lean_copyright(code).rstrip("\n"))
+    # Keep every character of the Lean source verbatim (Unicode included). The
+    # pdfLaTeX build renders non-ASCII glyphs through the leanbox literate table.
+    source = strip_lean_copyright(code).rstrip("\n")
     listing_path = LISTINGS_DIR / listing_name
     listing_path.write_text(source + "\n", encoding="utf-8")
     rel_path = listing_path.relative_to(ROOT).as_posix()
