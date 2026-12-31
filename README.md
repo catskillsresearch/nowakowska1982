@@ -1,5 +1,6 @@
 [![Lean 4](https://img.shields.io/github/actions/workflow/status/catskillsresearch/nowakowska1982/build.yml?label=Lean%204)](https://github.com/catskillsresearch/nowakowska1982/actions/workflows/build.yml)
 [![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-11-15-000006.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-15-000006)
+[![Hexagon Math 2612.11528v1](https://img.shields.io/badge/Hexagon_Math-2612.11528v1-7c3aed.svg)](https://hexagonmath.org/2612.11528v1)
 [![Zenodo 24400750](https://img.shields.io/badge/Zenodo-24400750-0f766e.svg)](https://zenodo.org/records/24400750)
 [![HAL.science hal-05875576v1](https://img.shields.io/badge/HAL.science-hal--05875576v1-0f766e.svg)](https://hal.science/hal-05875576) 
 
